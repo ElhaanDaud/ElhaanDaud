@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336"
+     role="img" aria-labelledby="second-look-title" aria-describedby="second-look-description">
+  <title id="second-look-title">Second Look</title>
+  <desc id="second-look-description">Two synthetic inputs to Focus AI’s rule-based score each start at 1.00. The upper strip loses 0.50 for a phone. The lower strip loses 0.30 for a turned head and 0.20 for low posture. The strips finish at the same thickness and meet at 0.50. This illustrates the rule, not measured attention or model performance.</desc>
+
+  <g fill="#2638BD" aria-hidden="true">
+    <path d="M0 0h960v336H0z"/>
+
+    <g fill="#F6E9CB">
+      <path fill-rule="evenodd" d="M0 0h960v336H0z M8 8h944v320H8z"/>
+
+      <!-- SECOND: individually cut outlines on a common slant. -->
+      <g transform="matrix(1 0 -.125 1 55 53)" fill-rule="evenodd">
+        <path d="M10 0h41l8 9v14H22l-3 3v8l4 4 25 5 12 12v26L47 94H9L0 85V70h37l4-4v-8l-4-4-25-5L0 37V12Z"/>
+        <path transform="translate(68)" d="M0 0h48v21H20v16h25v20H20v16h28v21H0Z"/>
+        <path transform="translate(124)" d="M13 0h35l10 10v16H39v-4H23l-4 4v42l4 4h16v-5h19v16L47 94H13L0 81V13Z"/>
+        <path transform="translate(190)" d="M13 0h35l13 13v67L47 94H13L0 81V13Zm10 22-4 4v42l4 4h15l4-4V26l-4-4Z"/>
+        <path transform="translate(259)" d="M0 0h18l23 48V0h19v94H42L19 45v49H0Z"/>
+        <path transform="translate(328)" d="M0 0h39l23 20v54L40 94H0Zm20 22v50h12l10-9V31l-10-9Z"/>
+      </g>
+
+      <!-- LOOK: wider cuts and a lower, heavier line. -->
+      <g transform="matrix(1 0 -.125 1 55 169)" fill-rule="evenodd">
+        <path d="M0 0h26v87h44v27H0Z"/>
+        <path d="M98 0h50l17 16v81l-18 17H98L81 98V17Zm13 26-5 5v52l5 5h24l5-5V31l-5-5Z"/>
+        <path d="M192 0h50l17 16v81l-18 17h-49l-17-16V17Zm13 26-5 5v52l5 5h24l5-5V31l-5-5Z"/>
+        <path d="M270 0h26v44l32-44h35l-41 53 44 61h-34l-27-38-9 11v27h-26Z"/>
+      </g>
+
+      <!-- Strip thickness is the score; distance does not encode time.
+           Both strips run from x=462 to the same circular join. Their
+           thicknesses are 72 → 36 and 72 → 50.4 → 36. -->
+      <path d="M462 70h79l24 36h224v36H462z"/>
+      <path d="M462 194h327v36H628.6l-9.6 14.4h-63.6L541 266h-79z"/>
+      <circle cx="823" cy="168" r="100"/>
+    </g>
+
+    <!-- Detached shavings echo the depth of each cut. -->
+    <path fill="#FFD051" d="M557 48h68l24 36h-68z M553 284h60l14.4-21.6h-60z M640 263h60l9.6-14.4h-60z"/>
+
+    <!-- Shared 0.50 cut back into the paper silhouette. -->
+    <path fill-rule="evenodd" transform="translate(742 132) scale(.89 1)"
+          d="M11 0h26l11 11v50L37 72H11L0 61V11Zm8 16-4 4v32l4 4h10l4-4V20l-4-4Z
+             M56 58h14v14H56z
+             M82 0h43v16H97v12h19l11 11v22l-11 11H89L78 61V51h15v3l3 3h12l4-4v-8l-4-4H82Z
+             M145 0h26l11 11v50l-11 11h-26l-11-11V11Zm8 16-4 4v32l4 4h10l4-4V20l-4-4Z"/>
+  </g>
+</svg>
