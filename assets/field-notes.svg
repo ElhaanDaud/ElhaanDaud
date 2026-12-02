@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290"
+     role="img" aria-labelledby="cover-title" aria-describedby="cover-description">
+  <title id="cover-title">Field notes</title>
+  <desc id="cover-description">A field notebook cover. On a sketch of contour lines, an agent’s route forks into dashed alternatives and a solid copper trail. The routes are illustrative, not measured.</desc>
+  <style>
+    @media (prefers-color-scheme: light) {
+      .paper { fill: #f1ead8; }
+      .edge { stroke: #b1ab95; }
+      .lettering { fill: #263c34; }
+      .pencil { stroke: #63785f; }
+      .dot { fill: #63785f; }
+      .trail { stroke: #4b6558; }
+      .copper { stroke: #98492d; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #1c2729; }
+      .edge { stroke: #465651; }
+    }
+  </style>
+  <defs>
+    <pattern id="field-grid" x="421" y="25" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle class="dot" cx="8" cy="8" r="1.2" fill="#829987" opacity=".39"/>
+    </pattern>
+    <path id="letter-e" fill-rule="evenodd" d="M51 68C47 78 39 84 28 84 11 84 1 72 1 56 1 39 12 26 28 26 43 26 51 37 51 53H17v3c0 12 7 19 17 19 5 0 10-2 14-8ZM17 48h20c-.2-10-3-17-9-17-6.4 0-10 7-11 17Z"/>
+  </defs>
+
+  <rect class="paper edge" x=".5" y=".5" width="959" height="289" rx="11.5" fill="#222d2d" stroke="#52635a"/>
+  <path class="pencil" d="M34.5 25v240m6-240v240" stroke="#829987" opacity=".43"/>
+
+  <!-- Lettered outlines keep the cover identical without a font dependency. -->
+  <g class="lettering" fill="#e2e9d9" aria-hidden="true">
+    <g transform="translate(75 49)">
+      <!-- Field -->
+      <path d="M0 0h61l2 23h-4C55 10 49 5 37 5H27v33h8c8 0 11-4 13-13h4v31h-4c-2-9-5-13-13-13h-8v26c0 7 4 8 13 9v4H0v-4c8-1 10-3 10-9V13C10 7 8 5 0 4Z"/>
+      <path transform="translate(66)" d="M17 7a8.4 8.4 0 1 1 0 16.8A8.4 8.4 0 0 1 17 7ZM25 26v45c0 5 2 6 8 7v4H1v-4c6-1 8-2 8-7V41c0-5-2-7-8-7v-4l20-4Z"/>
+      <use href="#letter-e" x="103"/>
+      <path transform="translate(158)" d="M24-3v74c0 5 2 6 8 7v4H0v-4c6-1 8-2 8-7V12c0-5-2-7-8-7V1l20-4Z"/>
+      <path fill-rule="evenodd" transform="translate(192)" d="M45 57V43c0-7-4-12-10-12-10 0-15 10-15 23 0 12 5 21 14 21 6 0 11-5 11-10ZM61-3v71c0 6 2 8 8 8v4l-21 4-2-9c-4 6-10 9-17 9C14 84 4 73 4 57c0-19 12-31 28-31 5 0 10 1 13 4V12c0-5-3-7-9-7V1l21-4Z"/>
+    </g>
+    <g transform="translate(74 133) scale(1.21)">
+      <!-- notes -->
+      <path d="M24 26v10c5-6 11-10 19-10 12 0 18 7 18 20v25c0 5 2 6 8 7v4H38v-4c5-1 7-2 7-7V47c0-8-3-12-9-12-7 0-12 5-12 12v24c0 5 2 6 7 7v4H0v-4c6-1 8-2 8-7V41c0-5-2-7-8-7v-4l20-4Z"/>
+      <path fill-rule="evenodd" transform="translate(71)" d="M29 26c16 0 28 11 28 28 0 18-12 30-29 30C12 84 0 73 0 56c0-18 12-30 29-30Zm-1 5c-8 0-12 9-12 23 0 15 5 25 13 25s12-9 12-23c0-15-5-25-13-25Z"/>
+      <path transform="translate(132)" d="M25 11v17h16v6H25v32c0 7 2 10 7 10 3 0 6-2 8-5l3 3c-4 7-10 10-18 10-11 0-16-6-16-17V34H1v-4c10-4 15-11 19-19Z"/>
+      <use href="#letter-e" x="177"/>
+      <path transform="translate(234)" d="M41 29l1 16h-4c-3-9-8-14-15-14-6 0-9 3-9 7 0 5 4 7 13 10 12 4 19 8 19 18 0 11-9 18-24 18-8 0-16-2-21-5L0 62h4c4 11 10 17 19 17 6 0 10-3 10-8 0-5-5-7-14-10C8 57 1 53 1 43c0-10 9-17 22-17 6 0 13 1 18 3Z"/>
+    </g>
+  </g>
+
+  <g aria-hidden="true">
+    <rect x="421" y="25" width="496" height="240" fill="url(#field-grid)"/>
+
+    <!-- Two contour masses leave a saddle for the branches to pass through. -->
+    <g class="pencil" fill="none" stroke="#829987" stroke-width="1.5" opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M436 84c18-8 23-27 49-39 27-13 49-9 67-15m-104 79c33 4 46 19 78 17 30-2 34-17 53-25 14-7 37-4 46-19 7-13-1-27-13-35-9-7-14-10-18-17"/>
+      <path d="M465 89c7-11 23-27 42-31 18-4 32-1 47-9 13-7 29-5 43 5 12 8 15 19 5 26-9 6-21 4-34 9-16 7-25 20-44 22-18 2-39-6-54-10-7-2-9-6-5-12Z"/>
+      <path d="M488 88c7-9 21-15 34-15 17 0 28-4 42-11 8-5 19-2 23 3 6 8-11 10-21 13-16 5-26 18-41 19-13 1-24-2-34-5-3-1-4-2-3-4Z"/>
+      <path d="M658 252c12-10 19-25 35-32 13-6 29-3 42-10 14-8 23-21 45-23 26-3 40 16 51 37 7 13 17 24 37 28"/>
+      <path d="M681 252c10-11 17-20 34-21 14-1 25-4 36-13 11-9 22-16 35-15 17 1 23 19 32 32 5 7 11 13 20 17"/>
+      <path d="M710 252c10-9 26-6 42-18 11-8 19-17 31-15 13 2 15 23 28 33m-67 0c13-4 23-19 33-18 8 1 10 13 16 18"/>
+      <path d="m489 114-4 7m14-4-3 8m14-6-2 8m187 97-4-6m16 3-2-7m15 6v-8"/>
+    </g>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path class="trail" stroke="#a7baaa" stroke-width="4.5" d="M451 190c39 1 54-37 95-38"/>
+      <path class="trail" stroke="#a7baaa" stroke-width="3.8" stroke-dasharray="5 9"
+            d="M546 152c35-6 46-26 68-38 25-14 54-11 72-43m-26 95c31 24 58 21 93 2 48-26 89-23 126 21"/>
+      <path class="copper" stroke="#e4a780" stroke-width="5.8"
+            d="M546 152c39 1 70 25 114 14 47-12 63-51 105-69 30-13 64-7 96-36m-20 3 21-4-6 20"/>
+      <circle class="paper trail" cx="451" cy="190" r="9" fill="#222d2d" stroke="#a7baaa" stroke-width="3.8"/>
+      <path class="paper trail" d="M686 63l8 8-8 8-8-8Zm193 118 8 8-8 8-8-8Z" fill="#222d2d" stroke="#a7baaa" stroke-width="3.4"/>
+      <g class="paper copper" fill="#222d2d" stroke="#e4a780" stroke-width="4">
+        <circle cx="546" cy="152" r="8"/>
+        <circle cx="660" cy="166" r="8"/>
+      </g>
+    </g>
+  </g>
+</svg>
